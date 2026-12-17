@@ -1,12 +1,12 @@
-import AppRouter from './router/AppRouter'
-import './index.css'
+import AppRouter from './router/AppRouter';
+import './index.css';
 
 function App() {
   return (
-    <div className="min-h-screen bg-gray-50 text-gray-900">
+    <div className="min-h-screen bg-[#F7F6F3] text-[#151514]">
       <AppRouter />
     </div>
-  )
+  );
 }
 
-export default App
+export default App;
