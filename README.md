@@ -42,10 +42,9 @@ QuickQuiz 是一个基于前后端分离架构的个人题库管理与在线测�
 
 ## 🖼️ 界面预览
 
-<img width="639" height="941" alt="5aed737eaffad6539ec7d6dc9180b4d8" src="https://github.com/user-attachments/assets/259b4b9c-10e8-4e45-a9dd-610444b27710" />
-<img width="2560" height="1155" alt="ea76d0c0d1fccf67986ec6a42c824738" src="https://github.com/user-attachments/assets/6d225e4f-509b-4264-93a7-9490ac649806" />
-<img width="2544" height="1201" alt="ac99aae8d1be88ab5937bcd725daa739" src="https://github.com/user-attachments/assets/819f3cbb-2043-40ba-89d5-c8b775416485" />
-<img width="2560" height="1199" alt="17a352961f133b5e879582838a629acd" src="https://github.com/user-attachments/assets/170383e8-64d9-4df1-9a03-317f9e52e32e" />
+> 采用 **Studioform（瓷感工坊）** 视觉系统重塑，内置 14+ 专项真题考场与本地演示模式。
+
+![QuickQuiz 瓷感工坊工作台](docs/screenshots/studioform-home.png)
 
 ---
 
